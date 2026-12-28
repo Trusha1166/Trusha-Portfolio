@@ -1160,3 +1160,160 @@ footer {
     color: #b9ed83;
     transform: translateY(-3px);
 }
+
+/* =====================================
+   MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .navbar {
+        padding: 14px 20px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        background: #172b1d;
+        padding: 20px;
+        gap: 18px;
+        z-index: 100;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 35px 20px 50px;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .hero-visual {
+        order: 1;
+        width: 100%;
+        max-width: 350px;
+        height: 350px;
+        margin: auto;
+        transform: none;
+    }
+
+    .hero-content {
+        order: 2;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-image {
+        width: 210px;
+        height: 210px;
+    }
+
+    .orbit-one {
+        width: 245px;
+        height: 245px;
+    }
+
+    .orbit-two {
+        width: 280px;
+        height: 280px;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 9vw, 45px);
+        letter-spacing: -1px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .intro {
+        font-size: 14px;
+        margin: 0 auto 25px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 30px;
+    }
+
+    .hero-bottom {
+        width: 100%;
+        font-size: 9px;
+    }
+
+    .social-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .section {
+        padding: 60px 22px;
+    }
+
+    .certificate-container {
+        grid-template-columns: 1fr;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        padding: 25px 15px;
+    }
+}
+
+@media screen and (max-width: 420px) {
+
+    .hero-visual {
+        transform: scale(0.9);
+        margin: -15px auto;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .welcome {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+}
+
