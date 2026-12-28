@@ -1,433 +1,251 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Portfolio of Trusha Chaudhari, a Computer Science and Engineering student interested in data analysis, machine learning and web development.">
+    <meta name="theme-color" content="#10251d">
     <title>Trusha Chaudhari | Portfolio</title>
-
-    <meta name="description" content="Portfolio of Trusha Chaudhari, Computer Science student interested in Data Analysis and Web Development.">
-
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
+    <!-- Subtle animated background -->
+    <canvas id="network-bg" aria-hidden="true"></canvas>
 
-    <!-- ANIMATED BACKGROUND -->
-    <canvas id="network-bg"></canvas>
-
-    <!-- NAVIGATION -->
+    <!-- Navigation -->
     <header>
-        <nav class="navbar">
-
+        <nav class="navbar" aria-label="Main navigation">
             <a href="#home" class="logo">TRUSHA<span>.</span></a>
-
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#learning">Learning</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#certificates">Certificates</a></li>
                 <li><a href="#events">Events</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-
             <a href="#contact" class="nav-button">Let's Connect ↗</a>
-
-            <button class="menu-toggle" aria-label="Open navigation menu">☰</button>
-
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
         </nav>
     </header>
 
-
-    <!-- HOME SECTION -->
-    <section id="home" class="hero">
-
-        <div class="hero-content">
-
-            <p class="welcome">
-                B.TECH CSE STUDENT · PARUL UNIVERSITY
-            </p>
-
-            <h1>
-                Hello, I'm<br>
-                <span>Trusha Chaudhari.</span>
-            </h1>
-
-            <h2>
-                Data Analysis | Web Development
-            </h2>
-
-            <p class="intro">
-                I'm a third-year Computer Science and Engineering
-                student who enjoys working with data and building
-                websites.
-
-                Currently, I'm exploring data analysis using Python,
-                Pandas, NumPy, Matplotlib and Seaborn through
-                Google Colab, while learning Machine Learning
-                and improving my web development skills.
-
-                I enjoy turning what I learn into practical projects
-                and gaining experience through hands-on learning.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#projects" class="btn">
-                    Explore My Projects ↗
-                </a>
-
-                <a href="documents/Trusha_Chaudhari_Resume.pdf"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="btn btn-outline">
-                    My Resume ↓
-                </a>
-
+    <main>
+        <!-- Home -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="welcome">B.TECH CSE STUDENT · PARUL UNIVERSITY</p>
+                <h1>Hello, I'm<br><span>Trusha Chaudhari.</span></h1>
+                <h2>Data Analysis | Web Development</h2>
+                <p class="intro">
+                    I'm a third-year Computer Science and Engineering student interested in data analysis,
+                    machine learning and web development. I use Python libraries and Google Colab to explore
+                    datasets and create visualizations, while building my programming and full-stack
+                    development skills through coursework and practical projects.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">Explore My Projects ↗</a>
+                    <a href="documents/Trusha_Chaudhari_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">My Resume ↓</a>
+                </div>
+                <div class="hero-bottom">
+                    <span>TRUSHA'S DIGITAL SPACE</span>
+                    <span>01 / 08</span>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/chaudhari-trusha-3a855a3a0/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="https://github.com/Trusha1166" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
             </div>
 
-            <div class="hero-bottom">
-                <span>TRUSHA'S DIGITAL SPACE</span>
-                <span>01 / 07</span>
+            <div class="hero-visual">
+                <div class="data-label label-top"><span class="status-dot"></span> OPEN TO INTERNSHIP OPPORTUNITIES</div>
+                <div class="photo-orbit orbit-one"></div>
+                <div class="photo-orbit orbit-two"></div>
+                <div class="hero-image">
+                    <img src="images/profile.jpeg" alt="Portrait of Trusha Chaudhari">
+                </div>
+                <div class="floating-card card-top"><span>01</span><p>DATA ANALYSIS</p></div>
+                <div class="floating-card card-bottom"><span>02</span><p>WEB DEVELOPMENT</p></div>
+                <div class="data-label label-bottom">PYTHON · JAVASCRIPT · SQL</div>
             </div>
+        </section>
 
+        <!-- About -->
+        <section id="about" class="section">
+            <p class="section-subtitle">01 / ABOUT ME</p>
+            <h2>Curious Mind.<br><span>Practical Learner.</span></h2>
+            <p>
+                I am Trusha Chaudhari, a third-year B.Tech Computer Science and Engineering student at
+                Parul University, Vadodara. I am looking for an internship or training opportunity where
+                I can apply what I have learned, gain practical experience and understand how technology
+                is used in a professional environment.
+            </p>
+            <p>
+                My current interests include data analysis, machine learning and web development. I enjoy
+                learning new tools, practising programming and turning academic concepts into useful work.
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="section">
+            <p class="section-subtitle">02 / EDUCATION</p>
+            <h2>My Academic <span>Background.</span></h2>
+            <div class="certificate-container">
+                <article class="certificate-card">
+                    <span>2024–2028</span>
+                    <h3>B.Tech – Computer Science and Engineering</h3>
+                    <p>Parul University, Vadodara · 3rd Year, 6th Semester · CGPA: 7.56 / 10</p>
+                </article>
+                <article class="certificate-card">
+                    <span>2023</span>
+                    <h3>Class XII – GSEB</h3>
+                    <p>B.B. Sarvajanik High School, Karchelia</p>
+                </article>
+                <article class="certificate-card">
+                    <span>2021</span>
+                    <h3>Class X – GSEB</h3>
+                    <p>SMT S.P.R. Shah School, Karchelia</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <p class="section-subtitle">03 / TECH STACK</p>
+            <h2>Tools &amp; Technologies</h2>
+            <div class="skills-container">
+                <span>Python</span><span>Java</span><span>C</span><span>SQL</span>
+                <span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span>
+                <span>Scikit-learn</span><span>Google Colab</span><span>Jupyter Notebook</span>
+                <span>Microsoft Excel</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+                <span>React.js</span><span>PHP</span><span>MySQL</span><span>VS Code</span>
+            </div>
+        </section>
+
+        <!-- Current academic learning -->
+        <section id="learning" class="section">
+            <p class="section-subtitle">04 / CURRENT LEARNING</p>
+            <h2>What I'm <span>Learning.</span></h2>
+            <div class="certificate-container">
+                <article class="certificate-card">
+                    <span>01</span>
+                    <h3>Machine Learning Lab</h3>
+                    <p>Using Google Colab and Python libraries to work with datasets, perform basic data analysis and create visualizations.</p>
+                </article>
+                <article class="certificate-card">
+                    <span>02</span>
+                    <h3>Compiler Design</h3>
+                    <p>Studying compiler concepts and practising related programming exercises.</p>
+                </article>
+                <article class="certificate-card">
+                    <span>03</span>
+                    <h3>Mobile Application Development</h3>
+                    <p>Learning Android application development and how mobile apps are built.</p>
+                </article>
+                <article class="certificate-card">
+                    <span>04</span>
+                    <h3>Full-Stack Web Development</h3>
+                    <p>Studying web application development and full-stack concepts through coursework and practical exercises.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <p class="section-subtitle">05 / SELECTED WORK</p>
+            <h2>Projects I've <span>Worked On.</span></h2>
+            <div class="project-container">
+                <article class="project-card">
+                    <span class="project-number">PROJECT 01</span>
+                    <h3>SCET Admission – College Admission Management System</h3>
+                    <p>
+                        Built a college admission web portal supporting student registration, course
+                        selection and payment workflows. Designed relational MySQL tables to store
+                        applicant records and track admission statuses, and implemented form validation
+                        to reduce incomplete or invalid submissions.
+                    </p>
+                    <p class="project-tech">HTML · CSS · JavaScript · PHP · MySQL</p>
+                    <a href="https://github.com/Trusha1166" target="_blank" rel="noopener noreferrer">View GitHub Profile ↗</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Certifications: all five items listed on the supplied resume -->
+        <section id="certificates" class="section">
+            <p class="section-subtitle">06 / ACHIEVEMENTS</p>
+            <h2>Learning &amp; <span>Certifications.</span></h2>
+            <div class="certificate-container">
+                <article class="certificate-card">
+                    <span>01 · JAN–APR 2026</span>
+                    <h3>Computer Networks and Internet Protocol</h3>
+                    <p>12-Week Course · NPTEL / IIT Kharagpur · Ministry of Education, Government of India</p>
+                </article>
+                <article class="certificate-card">
+                    <span>02 · AUG 2026</span>
+                    <h3>AWS Academy Graduate – Cloud Foundations</h3>
+                    <p>Training Badge · AWS Academy · 20 Hours</p>
+                </article>
+                <article class="certificate-card">
+                    <span>03 · SEP 2026</span>
+                    <h3>AI Fundamentals: Foundations for Understanding AI</h3>
+                    <p>Cisco Networking Academy &amp; IBM SkillsBuild · Via Parul University</p>
+                </article>
+                <article class="certificate-card">
+                    <span>04 · JAN–MAR 2026</span>
+                    <h3>Value Added Course: Web Development Using React.js</h3>
+                    <p>Parul University (PIT) · 30 Hours</p>
+                </article>
+                <article class="certificate-card">
+                    <span>05 · JUL–SEP 2025</span>
+                    <h3>Value Added Course: Introduction to Microsoft Azure and Cloud Computing</h3>
+                    <p>Parul University (PIT) · 16 Hours</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Events -->
+        <section id="events" class="section">
+            <p class="section-subtitle">07 / PARTICIPATION</p>
+            <h2>Events &amp; <span>Experiences.</span></h2>
+            <div class="certificate-container">
+                <article class="certificate-card">
+                    <span>DEC 2026</span>
+                    <h3>Futuready Builders Lab</h3>
+                    <p>Certificate of Participation · Hack2skill &amp; THE PU AI SOCIETY, Parul University, Vadodara</p>
+                </article>
+                <article class="certificate-card">
+                    <span>DEC 2025</span>
+                    <h3>AWS Students Community Day 2025</h3>
+                    <p>Certificate of Participation · AWS Cloud Club &amp; Parul University</p>
+                </article>
+                <article class="certificate-card">
+                    <span>2025</span>
+                    <h3>MIC MASTER – 2025</h3>
+                    <p>Certificate of Participation · Career Development Cell, Parul University</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <p class="section-subtitle">08 / GET IN TOUCH</p>
+            <h2>Let's Build Something<br><span>Meaningful Together.</span></h2>
+            <p>Open to internship opportunities, training experiences and learning collaborations.</p>
+            <a href="mailto:chaudharitrushaj03@gmail.com" class="btn">Contact Me ↗</a>
             <div class="social-links">
-
-                <a href="https://www.linkedin.com/in/chaudhari-trusha-3a855a3a0/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    LinkedIn ↗
-                </a>
-
-                <a href="https://github.com/Trusha1166"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    GitHub ↗
-                </a>
-
+                <a href="https://www.linkedin.com/in/chaudhari-trusha-3a855a3a0/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a href="https://github.com/Trusha1166" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="mailto:chaudharitrushaj03@gmail.com">Email ↗</a>
             </div>
+        </section>
+    </main>
 
-        </div>
-
-
-        <!-- PROFILE AREA -->
-        <div class="hero-visual">
-
-            <div class="data-label label-top">
-                <span class="status-dot"></span>
-                AVAILABLE FOR OPPORTUNITIES
-            </div>
-
-            <div class="photo-orbit orbit-one"></div>
-            <div class="photo-orbit orbit-two"></div>
-
-            <div class="hero-image">
-                <img src="images/profile.jpeg"
-                     alt="Trusha Chaudhari">
-            </div>
-
-            <div class="floating-card card-top">
-                <span>01</span>
-                <p>DATA ANALYSIS</p>
-            </div>
-
-            <div class="floating-card card-bottom">
-                <span>02</span>
-                <p>WEB DEVELOPMENT</p>
-            </div>
-
-            <div class="data-label label-bottom">
-                PYTHON · JAVASCRIPT · SQL
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-    <section id="about" class="section">
-
-        <p class="section-subtitle">01 / ABOUT ME</p>
-
-        <h2>
-            Curious Mind.<br>
-            <span>Creative Developer.</span>
-        </h2>
-
-        <p>
-            I am Trusha Chaudhari, a third-year B.Tech Computer
-            Science and Engineering student at Parul University,
-            Vadodara.
-
-            I am interested in Data Analysis, Machine Learning
-            and Web Development.
-
-            I enjoy learning new technologies, exploring datasets,
-            creating visualizations and developing web applications.
-
-            I am currently looking for internship and training
-            opportunities where I can apply my knowledge,
-            improve my technical skills and gain practical
-            experience in a professional environment.
-        </p>
-
-        <div class="about-details">
-
-            <p><strong>University:</strong> Parul University</p>
-
-            <p><strong>Degree:</strong> B.Tech Computer Science and Engineering</p>
-
-            <p><strong>Current Year:</strong> Third Year</p>
-
-            <p><strong>CGPA:</strong> 7.56 / 10</p>
-
-            <p><strong>Graduation:</strong> 2028</p>
-
-        </div>
-
-    </section>
-
-
-    <!-- SKILLS SECTION -->
-    <section id="skills" class="section">
-
-        <p class="section-subtitle">02 / TECH STACK</p>
-
-        <h2>Tools & Technologies</h2>
-
-        <div class="skills-container">
-
-            <span>Python</span>
-            <span>Java</span>
-            <span>C</span>
-            <span>SQL</span>
-
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>React.js</span>
-            <span>PHP</span>
-
-            <span>MySQL</span>
-            <span>Pandas</span>
-            <span>NumPy</span>
-            <span>Matplotlib</span>
-            <span>Seaborn</span>
-            <span>Scikit-learn</span>
-
-            <span>Google Colab</span>
-            <span>Jupyter Notebook</span>
-            <span>Microsoft Excel</span>
-            <span>VS Code</span>
-
-        </div>
-
-    </section>
-
-
-    <!-- PROJECTS SECTION -->
-    <section id="projects" class="section">
-
-        <p class="section-subtitle">03 / SELECTED WORK</p>
-
-        <h2>Projects That I've Built</h2>
-
-        <div class="project-container">
-
-            <div class="project-card">
-
-                <span class="project-number">PROJECT 01</span>
-
-                <h3>SCET Admission Management System</h3>
-
-                <p>
-                    A college admission management website
-                    supporting student registration, course
-                    selection and payment workflows.
-
-                    Designed to manage applicant information
-                    and help organize the admission process.
-                </p>
-
-                <p class="project-tech">
-                    HTML · CSS · JavaScript · PHP · MySQL
-                </p>
-
-                <a href="#" aria-label="SCET Admission Management System project">
-                    Project Details ↗
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- CERTIFICATES SECTION -->
-    <section id="certificates" class="section">
-
-        <p class="section-subtitle">04 / ACHIEVEMENTS</p>
-
-        <h2>Learning & Certifications</h2>
-
-        <div class="certificate-container">
-
-            <div class="certificate-card">
-                <span>01</span>
-                <h3>Computer Networks and Internet Protocol</h3>
-                <p>
-                    NPTEL / IIT Kharagpur
-                    <br>12-Week Course | Jan–Apr 2026
-                </p>
-            </div>
-
-            <div class="certificate-card">
-                <span>02</span>
-                <h3>AWS Academy Graduate – Cloud Foundations</h3>
-                <p>
-                    AWS Academy
-                    <br>20 Hours | Aug 2026
-                </p>
-            </div>
-
-            <div class="certificate-card">
-                <span>03</span>
-                <h3>AI Fundamentals</h3>
-                <p>
-                    Cisco Networking Academy & IBM SkillsBuild
-                    <br>Sep 2026
-                </p>
-            </div>
-
-            <div class="certificate-card">
-                <span>04</span>
-                <h3>Web Development Using React.js</h3>
-                <p>
-                    Parul University
-                    <br>30 Hours | Jan–Mar 2026
-                </p>
-            </div>
-
-            <div class="certificate-card">
-                <span>05</span>
-                <h3>Introduction to Microsoft Azure and Cloud Computing</h3>
-                <p>
-                    Parul University
-                    <br>16 Hours | Jul–Sep 2025
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- EVENTS AND PARTICIPATION -->
-    <section id="events" class="section">
-
-        <p class="section-subtitle">05 / PARTICIPATION</p>
-
-        <h2>Events & Activities</h2>
-
-        <div class="certificate-container">
-
-            <div class="certificate-card">
-                <span>01</span>
-                <h3>Futuready Builders Lab</h3>
-                <p>
-                    Certificate of Participation
-                    <br>Hack2skill & THE PU AI SOCIETY
-                    <br>Parul University | Dec 2026
-                </p>
-            </div>
-
-            <div class="certificate-card">
-                <span>02</span>
-                <h3>AWS Students Community Day 2025</h3>
-                <p>
-                    Certificate of Participation
-                    <br>AWS Cloud Club & Parul University
-                    <br>Dec 2025
-                </p>
-            </div>
-
-            <div class="certificate-card">
-                <span>03</span>
-                <h3>MIC MASTER – 2025</h3>
-                <p>
-                    Certificate of Participation
-                    <br>Career Development Cell
-                    <br>Parul University | 2025
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="section">
-
-        <p class="section-subtitle">06 / GET IN TOUCH</p>
-
-        <h2>
-            Let's Build Something<br>
-            <span>Meaningful Together.</span>
-        </h2>
-
-        <p>
-            Open to internship opportunities, learning
-            experiences and collaborations.
-
-            Feel free to connect with me.
-        </p>
-
-        <a href="mailto:chaudharitrushaj03@gmail.com"
-           class="btn">
-            Contact Me ↗
-        </a>
-
-        <div class="social-links">
-
-            <a href="mailto:chaudharitrushaj03@gmail.com">
-                Email ↗
-            </a>
-
-            <a href="https://www.linkedin.com/in/chaudhari-trusha-3a855a3a0/"
-               target="_blank"
-               rel="noopener noreferrer">
-                LinkedIn ↗
-            </a>
-
-            <a href="https://github.com/Trusha1166"
-               target="_blank"
-               rel="noopener noreferrer">
-                GitHub ↗
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- FOOTER -->
     <footer>
-
         <p>© 2026 Trusha Chaudhari. All Rights Reserved.</p>
-
-        <p>Designed & Developed with curiosity.</p>
-
+        <p>Designed &amp; Developed with curiosity.</p>
     </footer>
 
-
-    <!-- JAVASCRIPT -->
     <script src="js/script.js"></script>
-
 </body>
 </html>
